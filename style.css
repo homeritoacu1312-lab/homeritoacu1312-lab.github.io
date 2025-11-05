@@ -1,0 +1,136 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #dbefff, #ffffff);
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+.cv-container {
+    max-width: 850px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    padding: 40px;
+    overflow: hidden;
+}
+
+/* ===== ENCABEZADO ===== */
+header {
+    text-align: center;
+    border-bottom: 3px solid #007acc;
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    font-size: 2.2em;
+    color: #007acc;
+    margin: 10px 0 5px 0;
+}
+
+header h2 {
+    font-size: 1.1em;
+    color: #555;
+    font-weight: normal;
+}
+
+.foto-perfil {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #007acc;
+    margin-bottom: 10px;
+}
+
+/* ===== SECCIONES ===== */
+section {
+    margin-bottom: 25px;
+}
+
+h3 {
+    color: #007acc;
+    border-left: 4px solid #007acc;
+    padding-left: 10px;
+    font-size: 1.3em;
+    margin-bottom: 10px;
+}
+
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+p, li {
+    line-height: 1.6;
+}
+
+.item {
+    margin-bottom: 15px;
+}
+
+.fecha {
+    color: #555;
+    font-style: italic;
+    font-size: 0.9em;
+}
+
+/* ===== HABILIDADES ===== */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skills span {
+    background: #007acc;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 0.9em;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.skills span:hover {
+    transform: scale(1.1);
+    background: #005fa3;
+}
+
+/* ===== ANIMACIONES ===== */
+.animado {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+.animado.mostrar {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ===== CONTACTO ===== */
+.contacto ul li {
+    margin-bottom: 6px;
+}
+
+/* ===== RESPONSIVO ===== */
+@media (max-width: 600px) {
+    .cv-container {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 1.8em;
+    }
+
+    h3 {
+        font-size: 1.1em;
+    }
+
+    .foto-perfil {
+        width: 100px;
+        height: 100px;
+    }
+}
